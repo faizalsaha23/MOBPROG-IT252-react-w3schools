@@ -4,14 +4,14 @@ import React, { Component } from 'react';
 class LegacyBadge extends Component {
   constructor(props) {
     super(props);
-    this.state = { campus: "Your Campus Here" };
+    this.state = { campus: "Magallanes, Makati City" };
   }
 
   render() {
     const { label = 'Legacy Badge' } = this.props;
     return (
       <span className="legacy-badge" title="Official Student Status">
-        {label} • Your Course / Year • Asia Pacific College ({this.state.campus})
+        {label} • BSIT / Sophomore • Asia Pacific College ({this.state.campus})
       </span>
     );
   }
