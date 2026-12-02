@@ -2,9 +2,18 @@ import React, { Component } from 'react';
 
 // ES6 class component
 class LegacyBadge extends Component {
+  constructor(props) {
+    super(props);
+    this.state = { campus: "Your Campus Here" };
+  }
+
   render() {
     const { label = 'Legacy Badge' } = this.props;
-    return <span className="legacy-badge">{label}</span>;
+    return (
+      <span className="legacy-badge" title="Official Student Status">
+        {label} • Your Course / Year • Asia Pacific College ({this.state.campus})
+      </span>
+    );
   }
 }
 
